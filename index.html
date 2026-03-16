@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickCart: Shop Online</title>
+    <link rel="stylesheet" href="style2.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+    <input type="checkbox" name="sidebar-active" id="sidebar-active">
+    <label for="sidebar-active" class="overlay"></label>
+    <nav class="navbar" style="grid-area: navbar;">
+
+        <h2 class="nav-head">
+            <span class="material-symbols-outlined" id="logo">shopping_bag_speed</span>
+            QuickCart
+        </h2>
+
+        <div class="links">
+            <a href="#" class="nav-links">Home</a>
+            <a href="#" class="nav-links">Products</a>
+            <a href="#" class="nav-links">Categories</a>
+            <a href="#" class="nav-links">About</a>
+            <a href="#" class="nav-links">Contact</a>
+        </div>
+
+        <span class="material-symbols-outlined icon-right" id="icon-left">search</span>
+        <label for="sidebar-active" class="material-symbols-outlined icon-right" id="icon-right">menu</label>
+
+
+    </nav>
+
+    <aside class="sidebar" style="grid-area: sidebar;">
+
+        <label for="sidebar-active" class="material-symbols-outlined icon-right" id="icon-side">close</label>
+        <div class="slinks">
+            <a href="#" class="side-links">Home</a>
+            <a href="#" class="side-links">Products</a>
+            <a href="#" class="side-links">Categories</a>
+            <a href="#" class="side-links">About</a>
+            <a href="#" class="side-links">Contact</a>
+        </div>
+
+
+
+    </aside>
+
+    <div class="poster" style="grid-area: poster;">
+
+        <div class="poster-card1">
+
+            <h1 class="main-head">
+                Discover Premium <br> Gadgets
+            </h1>
+
+            <p class="med-text">Shop the latest tech products with unbeatable deals.</p>
+
+            <div class="button">
+                <button id="buttonleft">Shop Now</button>
+                <button id="buttonright">View Products</button>
+            </div>
+
+        </div>
+        <div class="poster-card2">
+
+
+            <div class="backgroundimage"></div>
+
+            <img src="bg.png" alt="Error Loading Image">
+
+        </div>
+
+    </div>
+
+    <div class="main" style="grid-area: main;">
+
+        <h3 class="main-head1" style="grid-area: main-head;">Trending Products</h3>
+
+        <div class="card" style="grid-area: card;">
+
+
+            <div class="cards">
+
+                <img src="shoes.png" alt="Product Image" class="prod-img" style="grid-area: image;">
+
+                <h3 class="card-head" style="grid-area: name;">Running Shoes
+
+                    <span class="material-symbols-outlined" id="ratings">starsstarsstarsstars<span
+                            style="color: silver;">stars</span>
+
+                </h3>
+
+                <button class="cta-button" style="grid-area: buttons;">Add to Cart</button>
+
+            </div>
+            <div class="cards">
+
+                <img src="swatch.png" alt="Product Image" class="prod-img">
+
+                <h3 class="card-head" style="grid-area: name;">Smart Watch
+
+                    <span class="material-symbols-outlined" id="ratings">starsstarsstarsstars<span
+                            style="color: silver;">stars</span>
+
+                </h3>
+
+                <button class="cta-button" style="grid-area: buttons;">Add to Cart</button>
+
+            </div>
+            <div class="cards">
+
+                <img src="eps.png" alt="Product Image" class="prod-img">
+
+                <h3 class="card-head" style="grid-area: name;">Wireless Earbuds
+
+                    <span class="material-symbols-outlined" id="ratings">starsstarsstarsstars<span
+                            style="color: silver;">stars</span>
+
+                </h3>
+
+                <button class="cta-button" style="grid-area: buttons;">Add to Cart</button>
+
+            </div>
+            <div class="cards">
+
+                <img src="lb.png" alt="Product Image" class="prod-img">
+
+                <h3 class="card-head" style="grid-area: name;">Laptop Bag
+
+                    <span class="material-symbols-outlined" id="ratings">starsstarsstarsstars<span
+                            style="color: silver;">stars</span>
+
+                </h3>
+
+                <button class="cta-button" style="grid-area: buttons;">Add to Cart</button>
+
+            </div>
+
+        </div>
+
+        <div class="main-info" style="grid-area: mainf;">
+
+            <div class="mainf">
+
+                <span class="material-symbols-outlined" id="iconf">delivery_truck_speed</span>
+                <div class="textf">
+                    <p class="head">Free Shipping</p>
+                    <p class="small-text">Fast delivery worldwide</p>
+
+                </div>
+
+            </div>
+            <div class="mainf">
+
+                <span class="material-symbols-outlined" id="iconf">encrypted_add_circle</span>
+                <div class="textf">
+                    <p class="head">Secure Payment</p>
+                    <p class="small-text">Protected & Encrypted</p>
+                </div>
+
+            </div>
+            <div class="mainf" id="last">
+
+                <span class="material-symbols-outlined" id="iconf">support_agent</span>
+                <div class="textf">
+                    <p class="head">24/7 Support</p>
+                    <p class="small-text">There to help anytime</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="newsletter" style="grid-area: newsl;">
+
+        <h2 class="foot-head">Subscribe for Latest Deals</h2>
+
+        <div class="inputdata">
+            <input type="email" name="email" id="email" placeholder="Enter your email">
+            <button class="button">Subscribe</button>
+        </div>
+
+    </div>
+
+    <footer class="foot" style="grid-area: footer;">
+        <h2 class="foot-head">
+            <span class="material-symbols-outlined" id="logo">shopping_bag_speed</span>
+            QuickCart
+
+            <p class="small-text"> Your favorite online store.</p>
+        </h2>
+
+        <div class="footlinks">
+
+            <h2 class="foothead"> Quick Links</h2>
+
+            <a href="#" class="flinks">Home</a>
+            <a href="#" class="flinks">Products</a>
+            <a href="#" class="flinks">About</a>
+            <a href="#" class="flinks">Contact</a>
+
+        </div>
+        <div class="footlinks">
+
+            <h2 class="foothead">Support</h2>
+
+            <a href="#" class="flinks">FAQ</a>
+            <a href="#" class="flinks">Returns</a>
+            <a href="#" class="flinks">Shipping</a>
+
+        </div>
+        <div class="soc-icons">
+
+            <a href="#" class="fa fa-facebook" id="soc-icons"></a>
+            <a href="#" class="fa fa-twitter" id="soc-icons"></a>
+            <a href="#" class="fa fa-instagram" id="soc-icons"></a>
+
+        </div>
+    </footer>
+
+</body>
+
+</html>
